@@ -1,0 +1,14 @@
+{
+  "modules": [
+    {
+      "name": "AWC Login Page",
+      "url": "https://www.google.com",
+      "threshold_ms": 1500
+    },
+    {
+      "name": "AWC Search Module",
+      "url": "https://www.example.com",
+      "threshold_ms": 2000
+    }
+  ]
+}
